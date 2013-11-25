@@ -3,6 +3,7 @@
 
 1. Update Stable Tag in readme.txt
 2. Update Changelog in readme.txt
+3. Update Version in press-pay.php
 
 ### Git Setup
 
