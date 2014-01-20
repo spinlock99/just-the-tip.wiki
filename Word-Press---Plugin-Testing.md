@@ -16,6 +16,16 @@ Edit Post-Receive Hook:
     #!/bin/sh
     GIT_WORK_TREE=/home/atomicbr/www/leanpipeline.com/wp-content/plugins/press-pay git checkout -f test
 
+Make Post-Receive Hook Executable:
+----------------------------------
+
+    atomicbr@kona$chmod ugo+x press-pay.git/hooks/post-receive
+
+Create Directory for Git Work Tree:
+-----------------------------------
+
+    atomicbr@kona$mkdir /home/atomicbr/www/leanpipeline.com/wp-content/plugins/press-pay
+
 Locally
 =======
 
