@@ -50,6 +50,7 @@ When you push to production on kona, the source tree will be copied to the svn r
     atomicbr@atomicbroadcast.net [~]# cd press-pay.svn/
     atomicbr@atomicbroadcast.net [~/press-pay.svn]# ls
     ./  ../  .svn/  assets/  branches/  tags/  trunk/
+    atomicbr@atomicbroadcast.net [~/press-pay.svn]# zip -r ~/press-pay.zip trunk/
 
 Then, from your local machine, copy down the zipfile:
 
