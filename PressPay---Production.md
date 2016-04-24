@@ -42,23 +42,21 @@ When you push to production on kona, the source tree will be copied to the svn r
 
 ### SVN
 
-**Test:**
-Test trunk/ as press-pay.zip
+**Test trunk/ as press-pay.zip**
 
     atomicbr@atomicbroadcast.net
     zip -r ~/press-pay.zip trunk/
 
-Then, from your local machine, copy down the zipfile.
+Then, from your local machine, copy down the zipfile:
 
     dixon~$scp atomicbr@asmallorange:~/press-pay.zip .
 
-**Copy:**
-Copy trunk/ to a new tags directory
+**Copy trunk/ to a new tags directory**
 
     atomicbr@kona [~/press-pay.svn]# svn cp trunk tags/1.4
     A         tags/1.4
 
-Check in the changes
+**Check in the changes**
 
     atomicbr@kona [~/press-pay.svn]# svn ci -m "tagging version 1.4"
     Authentication realm: <http://plugins.svn.wordpress.org:80> Use your WordPress.org login
