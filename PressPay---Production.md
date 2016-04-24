@@ -44,8 +44,12 @@ When you push to production on kona, the source tree will be copied to the svn r
 
 **Test trunk/ as press-pay.zip**
 
-    atomicbr@atomicbroadcast.net
-    zip -r ~/press-pay.zip trunk/
+    dixon~$ssh atomicbr@asmallorange
+    X11 forwarding request failed on channel 0
+    Last login: Sun Apr 24 17:32:19 2016 from 67.169.97.69
+    atomicbr@atomicbroadcast.net [~]# cd press-pay.svn/
+    atomicbr@atomicbroadcast.net [~/press-pay.svn]# ls
+    ./  ../  .svn/  assets/  branches/  tags/  trunk/
 
 Then, from your local machine, copy down the zipfile:
 
